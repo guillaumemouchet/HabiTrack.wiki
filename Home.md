@@ -4,8 +4,8 @@
 - Guillaume Mouchet
 
 # Analyse
-- [Cahier des charges](Cahier-des-charges)
-- [Spécifications détaillées](Spécifications-detaillées)
+- [Habitrack_cahier_des_charges.pdf](https://github.com/guillaumemouchet/HabiTrack/files/12439604/Habitrack_cahier_des_charges.pdf)
+- [habitrack_specification.pdf](https://github.com/guillaumemouchet/HabiTrack/files/12439609/habitrack_specification.pdf)
 
 # Conception
 - [Schéma de base de données](Schéma-de-base-de-données)
